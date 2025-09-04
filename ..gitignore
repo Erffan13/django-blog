@@ -1,0 +1,23 @@
+# محیط مجازی
+   venv/
+   env/
+
+   # فایل‌های موقت پایتون
+   __pycache__/
+   *.pyc
+   *.pyo
+   *.pyd
+
+   # دیتابیس SQLite
+   *.sqlite3
+
+   # فایل‌های استاتیک جمع‌آوری‌شده
+   staticfiles/
+
+   # فایل‌های حساس
+   *.env
+   *.secret
+
+   # فایل‌های موقت سیستم
+   .DS_Store
+   Thumbs.db
